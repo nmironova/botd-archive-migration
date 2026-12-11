@@ -39,3 +39,4 @@ https://www.facebook.com/1475268425673977
 ## Changes
 
 This policy may be updated if the application's functionality or data processing practices change.
+
